@@ -1,0 +1,89 @@
+.dash-container {
+  /* max-width: 900px; */
+  margin: 60px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: linear-gradient(90deg, #3b82f6, #22c55e); /* Blue → Green */
+  color: #ffffff;  /* White text for readability */
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.profile-row {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+.profile-row .label {
+  /* min-width: 80px; */
+  font-weight: 600;
+  color: #e0e0e0;  /* Slightly lighter for labels */
+}
+
+.profile-row span {
+  color: #ffffff;
+}
+
+/* Full-width banner */
+.welcome-banner {
+  width: 100%;
+  background: linear-gradient(90deg, #3b82f6, #22c55e); /* Blue → Green */
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Inner container to align text nicely on large screens */
+.welcome-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 20px;
+}
+
+.welcome-inner h2 {
+  margin: 0 0 14px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.profile-row {
+  display: flex;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+.profile-row .label {
+  min-width: 80px;
+  font-weight: 600;
+  color: #eaf3ff; /* softer label */
+}
+
+/* Content area for screens below the banner */
+.content-wrap {
+  max-width: 1200px;
+  margin: 24px auto 48px;
+  padding: 0 20px;
+}
+
+/* Optional: if ThreatGenerator needs breathing room */
+.content-wrap > * {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
